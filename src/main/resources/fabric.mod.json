@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "villager-refugees",
+	"version": "${version}",
+	"name": "villager-refugees",
+	"description": "Makes it so the Wandering Trader has a chance to sell villagers that need a new home.",
+	"authors": [
+		"niceduckdev"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/project/villager-refugees",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/villager-refugees/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.niceduck.villager_refugees.VillagerRefugees"
+		],
+		"client": [
+			"dev.niceduck.villager_refugees.client.VillagerRefugeesClient"
+		]
+	},
+	"mixins": [
+		"villager-refugees.mixins.json",
+		{
+			"config": "villager-refugees.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

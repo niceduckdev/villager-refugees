@@ -1,0 +1,14 @@
+{
+    "wants": {
+        "id": "minecraft:emerald",
+        "count": { "type": "minecraft:uniform", "min": 2, "max": 10 }
+    },
+    "gives": { "id": "villager-refugees:refugee", "count": 1 },
+    "max_uses": 1,
+    "given_item_modifier": [
+        {
+            "type": "minecraft:set_components",
+            "components": { "minecraft:villager/variant": "minecraft:snow" }
+        }
+    ]
+}

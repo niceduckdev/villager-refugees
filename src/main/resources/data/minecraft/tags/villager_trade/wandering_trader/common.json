@@ -1,0 +1,12 @@
+{
+    "replace": false,
+    "values": [
+        "villager-refugees:refugee_desert",
+        "villager-refugees:refugee_jungle",
+        "villager-refugees:refugee_plains",
+        "villager-refugees:refugee_savanna",
+        "villager-refugees:refugee_snow",
+        "villager-refugees:refugee_swamp",
+        "villager-refugees:refugee_taiga"
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "item.villager-refugees.refugee": "Villager Refugee",
+    "tooltip.villager-refugees.variant.desert": "Desert",
+    "tooltip.villager-refugees.variant.jungle": "Jungle",
+    "tooltip.villager-refugees.variant.plains": "Plains",
+    "tooltip.villager-refugees.variant.savanna": "Savanna",
+    "tooltip.villager-refugees.variant.snow": "Snow",
+    "tooltip.villager-refugees.variant.swamp": "Swamp",
+    "tooltip.villager-refugees.variant.taiga": "Taiga"
+}
